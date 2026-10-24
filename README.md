@@ -37,6 +37,7 @@ Pages は GitHub Actions（`.github/workflows/pages.yml`）が、Releases の `w
 | `it` | イタリア語 | Morph-it!、Wiktionary、FrequencyWords | CC BY-SA 2.0 / LGPL、CC BY-SA 4.0 |
 | `non` | 古ノルド語 | Wiktionary（規則で作った形を含む）、Zoëga の辞書（1910） | CC BY-SA 4.0、パブリックドメイン（電子化版は MIT） |
 | `sa` | サンスクリット語 | vidyut-prakriya で作った全語形（Dhātupāṭha を含む）、Wiktionary | MIT、CC BY-SA 4.0 |
+| `hbo` | 聖書ヘブライ語 | STEPBible-Data の TAHOT（ヘブライ語聖書の全語の形態の印と訳）と TBESH（見出し語） | CC BY 4.0 |
 | `en` | 英語 | AGID、Open English WordNet、EJDict-hand、UD English EWT、CMUdict | AGID（許諾）、CC BY 4.0、CC0、CC BY-SA 4.0、BSD-2 |
 
 各パックの中に、元のデータのライセンスの文書（`LICENSE.md`）と出典（`README.md`）、ファイルの一覧と sha256
