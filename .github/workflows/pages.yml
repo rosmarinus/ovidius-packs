@@ -1,0 +1,43 @@
+# ovidius-packs の .github/workflows/pages.yml に置くもの。
+# Releases の web (ovidius-web.zip) と packs (言語パックと index.json) から GitHub Pages を組み立てて出す。
+# ファイルをリポジトリに入れないので、パックやウェブアプリを入れ替えても git の履歴は大きくならない。
+# リリースのファイルを入れ替えても動かないので、入れ替えたら手で動かす: gh workflow run pages.yml -R rosmarinus/ovidius-packs
+name: Pages
+
+on:
+  workflow_dispatch:
+  release:
+    types: [published, edited]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Assemble the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p _site/packs dl
+          gh release download web -R "$GITHUB_REPOSITORY" -p ovidius-web.zip -D dl
+          unzip -q dl/ovidius-web.zip -d _site
+          gh release download packs -R "$GITHUB_REPOSITORY" -D _site/packs
+          touch _site/.nojekyll
+          ls -l _site _site/packs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

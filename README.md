@@ -9,6 +9,23 @@ Language packs for ovidius, a morphological analyzer for Latin, Classical Greek 
 The packs are attached to the [`packs`](https://github.com/rosmarinus/ovidius-packs/releases/tag/packs) release; `index.json`
 lists them with their versions, sizes, sha256 and licenses.
 
+## ウェブアプリ / Web app
+
+**<https://rosmarinus.github.io/ovidius-packs/>**
+
+ブラウザの中で動く ovidius（語の解析・変化表・発音）。入力した文はどこにも送らない。使う言語のパックを画面から入れると
+ブラウザに保存され、次からはネットにつながっていなくても使える。スマホではホーム画面に追加して使える。
+
+Ovidius in your browser (word analysis, inflection tables, pronunciation). Nothing you type is sent anywhere.
+Language packs are kept in the browser and work offline; on a phone, add it to the home screen.
+
+ウェブアプリには morpheus（MPL 2.0）を移植した部分が入っているので、同じ版のプログラムのソースを Releases の
+[`web`](https://github.com/rosmarinus/ovidius-packs/releases/tag/web) に `ovidius-src.tar.gz` として置いている（ライセンスは MPL 2.0）。
+The source code of the same version is attached to the [`web`](https://github.com/rosmarinus/ovidius-packs/releases/tag/web)
+release as `ovidius-src.tar.gz` (MPL 2.0).
+
+Pages は GitHub Actions（`.github/workflows/pages.yml`）が、Releases の `web` と `packs` のファイルから組み立てる。
+
 ## パック
 
 | コード | 言語 | 中身 | ライセンス |
