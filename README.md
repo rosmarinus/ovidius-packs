@@ -15,15 +15,12 @@ lists them with their versions, sizes, sha256 and licenses.
 |---|---|---|---|
 | `la` | ラテン語 | morpheus の stemlib、Whitaker's Words、Lewis & Short、Wiktionary（日本語） | MPL 2.0、CC BY-SA 4.0、Whitaker's Words（許諾） |
 | `grc` | 古典ギリシア語 | morpheus の stemlib、LSJ（Logeion）、Wiktionary（英語・日本語）、GLAUx の頻度 | MPL 2.0、CC BY-SA 4.0 |
-| `uk` | ウクライナ語 | brown-uk/dict_uk（ВЕСУМ）、Wiktionary、FrequencyWords | **CC BY-NC-SA 4.0（非営利のみ）**、CC BY-SA 4.0 |
+| `uk` | ウクライナ語 | morfologik-ukrainian-lt（brown-uk/dict_uk の ВЕСУМ から作られた LGPL 版）、Wiktionary、FrequencyWords | LGPL 2.1 以降、CC BY-SA 4.0 |
 | `ru` | ロシア語 | OpenCorpora、Wiktionary、FrequencyWords | CC BY-SA 3.0、CC BY-SA 4.0 |
 | `it` | イタリア語 | Morph-it!、Wiktionary、FrequencyWords | CC BY-SA 2.0 / LGPL、CC BY-SA 4.0 |
 | `non` | 古ノルド語 | Wiktionary（規則で作った形を含む）、Zoëga の辞書（1910） | CC BY-SA 4.0、パブリックドメイン（電子化版は MIT） |
 | `sa` | サンスクリット語 | vidyut-prakriya で作った全語形（Dhātupāṭha を含む）、Wiktionary | MIT、CC BY-SA 4.0 |
 | `en` | 英語 | AGID、Open English WordNet、EJDict-hand、UD English EWT、CMUdict | AGID（許諾）、CC BY 4.0、CC0、CC BY-SA 4.0、BSD-2 |
-
-ウクライナ語のパック（`uk`）は辞書が CC BY-NC-SA 4.0 なので、**営利目的には使えない**。ovidius はこのパックを
-入れる前に、その旨を示して確認する。
 
 各パックの中に、元のデータのライセンスの文書（`LICENSE.md`）と出典（`README.md`）、ファイルの一覧と sha256
 （`pack.json`）が入っている。パックのデータは ovidius のプログラム（MPL 2.0）とは別の著作物で、それぞれの元の
