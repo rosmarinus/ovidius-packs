@@ -45,6 +45,7 @@ Pages は GitHub Actions（`.github/workflows/pages.yml`）が、Releases の `w
 | `nl` | オランダ語 | dutch-pos-dict、Wiktionary、FrequencyWords | CC BY 3.0 / BSD、CC BY-SA 4.0 |
 | `en` | 英語 | AGID、Open English WordNet、EJDict-hand、UD English EWT、CMUdict、Tatoeba | AGID（許諾）、CC BY 4.0、CC0、CC BY-SA 4.0、BSD-2、CC BY 2.0 FR |
 | `ang` | 古英語 | Wiktionary（規則で作った形を含む）、Bosworth–Toller、UD Old English | CC BY-SA 4.0、CC BY 4.0 |
+| `got` | ゴート語（ウルフィラ訳聖書） | Wiktionary（規則で作った形を含む）、Streitberg 版の聖書の本文（Wikisource） | CC BY-SA 4.0、パブリックドメイン |
 | `non` | 古ノルド語 | Wiktionary（規則で作った形を含む）、Zoëga の辞書（1910） | CC BY-SA 4.0、パブリックドメイン（電子化版は MIT） |
 | `sa` | サンスクリット語 | vidyut-prakriya で作った全語形（Dhātupāṭha を含む）、Wiktionary | MIT、CC BY-SA 4.0 |
 | `hbo` | 聖書ヘブライ語 | STEPBible-Data の TAHOT（ヘブライ語聖書の全語の形態の印と訳）と TBESH（見出し語）、Wiktionary | CC BY 4.0、CC BY-SA 4.0 |
