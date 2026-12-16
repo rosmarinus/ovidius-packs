@@ -48,6 +48,8 @@ Pages は GitHub Actions（`.github/workflows/pages.yml`）が、Releases の `w
 | `got` | ゴート語（ウルフィラ訳聖書） | Wiktionary（規則で作った形を含む）、Streitberg 版の聖書の本文（Wikisource） | CC BY-SA 4.0、パブリックドメイン |
 | `cu` | 古代教会スラヴ語（9〜11 世紀の写本） | Wiktionary（規則と手で補った形を含む）、Corpus Cyrillo-Methodianum Helsingiense（CCMH）の写本の本文 | CC BY-SA 4.0、CC BY 4.0 |
 | `syc` | シリア語（古典シリア語。ペシッタ聖書や教父の著作） | Wiktionary（規則と手で補った形を含む）、Digital Syriac Corpus の本文 | CC BY-SA 4.0、CC BY 4.0 |
+| `akk` | アッカド語（翻字・楔形文字・正規形） | Oracc の注釈付き本文 | CC0 |
+| `sux` | シュメール語（翻字・楔形文字） | Oracc の注釈付き本文 | CC0 |
 | `non` | 古ノルド語 | Wiktionary（規則で作った形を含む）、Zoëga の辞書（1910） | CC BY-SA 4.0、パブリックドメイン（電子化版は MIT） |
 | `sa` | サンスクリット語 | vidyut-prakriya で作った全語形（Dhātupāṭha を含む）、Wiktionary | MIT、CC BY-SA 4.0 |
 | `hbo` | 聖書ヘブライ語 | STEPBible-Data の TAHOT（ヘブライ語聖書の全語の形態の印と訳）と TBESH（見出し語）、Wiktionary | CC BY 4.0、CC BY-SA 4.0 |
